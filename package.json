@@ -1,0 +1,21 @@
+{
+  "name": "hertod-bot",
+  "version": "1.0.0",
+  "description": "HERTOD BOT - Ultra-Lightweight Discord Music Bot (Zero-Bloat & Offloaded Lavalink)",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node --max-old-space-size=380 --optimize-for-size src/index.js",
+    "dev": "node --max-old-space-size=380 src/index.js"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "dependencies": {
+    "discord.js": "^14.16.3",
+    "dotenv": "^16.4.5",
+    "kazagumo": "^3.2.2",
+    "mongoose": "^8.8.0",
+    "shoukaku": "^4.1.1"
+  }
+}
